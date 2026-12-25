@@ -47,3 +47,7 @@ export interface Career {
 }
 
 export const career: Career = data
+
+export function formatPeriod({ date, start, end }: { date?: string; start?: string; end?: string }): string {
+  return date ?? `${start} – ${end ?? 'now'}`
+}
