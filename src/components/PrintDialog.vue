@@ -54,8 +54,8 @@ const fullCategories = computed({
   get: () => props.categories.filter(c => entriesIn(c).every(entry => selected.value.has(entry))),
   set: next => {
     const before = fullCategories.value
-    const changed = props.categories.find(c => next.includes(c) !== before.includes(c))
-    if (changed) select(entriesIn(changed), next.includes(changed))
+    const changed = props.categories.filter(c => next.includes(c) !== before.includes(c))
+    select(changed.flatMap(entriesIn), next.length > before.length)
   },
 })
 

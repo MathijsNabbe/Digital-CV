@@ -18,7 +18,38 @@
     ]
   },
   "defaultCategories": ["Development"],
-  "skills": [],
+  "skills": [
+    {
+      "title": "Backend",
+      "items": ["C#", ".NET", "ASP.NET Core", "FastEndpoints", "Entity Framework Core", "SQLite"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "Frontend",
+      "items": ["Vue", "Tailwind CSS", "HTML & CSS"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "DevOps & Infrastructure",
+      "items": ["CI/CD", "GitHub Actions", "Docker", "Linux"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "Quality & Integration",
+      "items": ["Automated testing", "xUnit", "SonarQube Cloud", "Aikido Security"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "Hospitality",
+      "items": ["Fine dining", "Whisky & Wine", "Food & drink pairing", "Guest relations", "Shift supervision", "Staff training"],
+      "categories": ["Hospitality"]
+    },
+    {
+      "title": "Safety",
+      "items": ["Emergency response (BHV)", "Evacuation planning", "Incident logging"],
+      "categories": ["First Aid"]
+    }
+  ],
   "work": [
     {
       "company": "STA Software (Pro4All)",
@@ -254,13 +285,6 @@
       "institution": "Royal Swinkels",
       "date": "03-2025",
       "categories": ["Hospitality"]
-    },
-    {
-      "title": "Havo (Natuur & Gezondheid)",
-      "categories": ["General"],
-      "institution": "Rodenborch College",
-      "start": "09-2013",
-      "end": "07-2019"
     },
     {
       "title": "Applicatie- en Mediaontwikkelaar (MBO 4)",

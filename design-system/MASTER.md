@@ -21,4 +21,4 @@ The token values live in `src/style.css`.
 - No icons or emoji, except the favicon (or fallback globe) next to a social link. Links are always labelled with words.
 - Movement is limited to short color transitions and smooth scrolling, both off under reduced motion.
 - Check at 375, 768, 1024 and 1440px.
-- Print uses its own plain A4 layout without photo or color. A single entry never splits across two pages.
+- Print follows the website on A4: photo, name, title and links in a left sidebar on every page, the same sections beside it. A single entry never splits across two pages.

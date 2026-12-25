@@ -1,6 +1,9 @@
 <script setup lang="ts">
-defineProps<{ categories: string[]; label: string }>()
+import { computed } from 'vue'
+
+const props = defineProps<{ categories: string[]; label: string }>()
 const active = defineModel<string[]>({ required: true })
+const allActive = computed(() => props.categories.every(c => active.value.includes(c)))
 
 function toggle(category: string) {
   active.value = active.value.includes(category)
@@ -11,6 +14,7 @@ function toggle(category: string) {
 
 <template>
   <div class="filter" role="group" :aria-label="label">
+    <button type="button" :aria-pressed="allActive" @click="active = allActive ? [] : [...categories]">All</button>
     <button
       v-for="category in categories"
       :key="category"

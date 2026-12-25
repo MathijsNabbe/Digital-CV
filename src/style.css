@@ -129,7 +129,7 @@ section > h2 {
   align-content: start;
 }
 
-.profile img {
+.profile > img {
   display: block;
   width: 5rem;
   height: auto;
@@ -156,11 +156,6 @@ section > h2 {
 
 .favicon > * {
   grid-area: 1 / 1;
-  width: 1rem;
-  height: 1rem;
-}
-
-.profile .favicon img {
   width: 1rem;
   height: 1rem;
 }
@@ -444,7 +439,7 @@ section > h2 {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .profile img {
+  .profile > img {
     width: 7rem;
   }
 
@@ -465,14 +460,15 @@ section > h2 {
   }
 }
 
-/* Paper: only the simple version prints */
+/* Paper: the website's sections beside a sidebar, sized for A4 */
 .print-resume {
   display: none;
 }
 
+/* No page margin, so the browser has no room for its own title, URL and date. */
 @page {
   size: A4;
-  margin: 14mm 16mm;
+  margin: 0;
 }
 
 @media print {
@@ -482,67 +478,122 @@ section > h2 {
 
   html {
     background: none;
-    color: #000;
     font-size: 9.5pt;
-    line-height: 1.4;
+    line-height: 1.45;
   }
 
   .print-resume {
     display: block;
+    /* The page margins, repeated on every page by the clone below */
+    padding: 14mm 14mm 14mm 64mm;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
   }
 
-  .print-resume h1 {
-    font-size: 20pt;
+  /* Fixed repeats the sidebar on every page */
+  .print-sidebar {
+    position: fixed;
+    top: 14mm;
+    left: 14mm;
+    width: 45mm;
+  }
+
+  .print-sidebar > img {
+    display: block;
+    width: 30mm;
+    height: auto;
+    margin-bottom: 4mm;
+  }
+
+  .print-sidebar h1 {
+    font-size: 16pt;
+  }
+
+  .print-sidebar ul {
+    display: grid;
+    gap: 2mm;
+    margin-top: 5mm;
+  }
+
+  .print-sidebar li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 2mm;
+  }
+
+  .print-sidebar .favicon {
+    align-self: start;
+    margin-top: 0.225rem;
+  }
+
+  .print-sidebar a {
+    display: block;
+    color: var(--muted-foreground);
+    font-size: 7.5pt;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+
+  .print-resume section + section {
+    margin-top: 8mm;
   }
 
   .print-resume h2 {
-    margin: 5mm 0 2mm;
-    padding-top: 1.5mm;
-    border-top: 1pt solid #000;
-    font-size: 12pt;
+    padding-top: 2mm;
+    font-size: 15pt;
     break-after: avoid;
   }
 
-  .print-resume h3 {
+  .print-resume .company {
+    margin-top: 4mm;
+  }
+
+  .print-resume .company + .company {
+    padding-top: 4mm;
+  }
+
+  .print-resume .company > h3 {
+    margin-left: 36mm;
+    break-after: avoid;
+  }
+
+  .print-resume .entry {
+    grid-template-columns: 32mm minmax(0, 1fr);
+    gap: 1mm 4mm;
     margin-top: 3mm;
-    font-size: 10.5pt;
-    break-after: avoid;
-  }
-
-  .print-resume h4 {
-    font-size: 9.5pt;
-  }
-
-  .print-resume a {
-    text-decoration: none;
-  }
-
-  .print-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 5mm;
-    margin-top: 1mm;
-  }
-
-  .print-entry {
-    margin-top: 1.5mm;
     break-inside: avoid;
   }
 
-  .print-line {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 5mm;
+  .print-resume .entry .meta {
+    font-size: 7.5pt;
   }
 
-  .print-line .meta {
-    flex: none;
-    font-size: 8pt;
+  .print-resume .entry > .meta {
+    text-wrap: balance;
   }
 
-  .print-entry ul {
-    padding-left: 4mm;
-    list-style: square;
+  .print-resume .entry h3 {
+    font-size: 1rem;
+  }
+
+  .print-resume .entry .meta + p,
+  .print-resume .entry h4 + p:not(.meta),
+  .print-resume .highlights {
+    margin-top: 1.5mm;
+  }
+
+  .print-resume .highlights {
+    gap: 0.5mm;
+  }
+
+  .print-resume .tags {
+    align-self: start;
+    gap: 1mm;
+  }
+
+  .print-resume .tags li {
+    font-size: 7.5pt;
   }
 }
