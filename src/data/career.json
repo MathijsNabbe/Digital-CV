@@ -17,6 +17,8 @@
       }
     ]
   },
+  "defaultCategories": ["Development"],
+  "skills": [],
   "work": [
     {
       "company": "STA Software (Pro4All)",
@@ -112,6 +114,7 @@
         },
         {
           "role": "Housekeeping",
+          "categories": ["Hospitality"],
           "start": "2021-04",
           "end": "2021-06",
           "employmentType": "Part-time"
@@ -187,12 +190,14 @@
         },
         {
           "role": "Technical Maintenance",
+          "categories": ["Hospitality"],
           "start": "2019-11",
           "end": "2020-02",
           "description": "Clean, repair and maintain all machinery within the production-lines."
         },
         {
           "role": "Crewtrainer",
+          "categories": ["Hospitality"],
           "start": "2018-06",
           "end": "2020-09",
           "description": "Additional tasks & responsibilities as a crew-member, such as reporting, training and improving the staff and their procedures."
@@ -216,6 +221,7 @@
   "education": [
     {
       "title": "Rijbewijs B",
+      "categories": ["General"],
       "institution": "CBR",
       "date": "2021-06"
     },
@@ -241,18 +247,17 @@
       "title": "First Emergency Responder (BHV)",
       "institution": "Arbocentrum",
       "date": "2025-12",
-      "categories": ["First Aid"],
-      "link": "/documents/Certificaat M.A.H. Nabbe.pdf"
+      "categories": ["First Aid"]
     },
     {
       "title": "Horeca Opleidings Programma (HOP)",
       "institution": "Royal Swinkels",
       "date": "2025-03",
-      "categories": ["Hospitality"],
-      "link": "/documents/HOP_Swincles.pdf"
+      "categories": ["Hospitality"]
     },
     {
       "title": "Havo (Natuur & Gezondheid)",
+      "categories": ["General"],
       "institution": "Rodenborch College",
       "start": "2013-09",
       "end": "2019-07"

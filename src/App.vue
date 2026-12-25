@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import career from './data/career.json'
+import { career } from './career.ts'
 </script>
 
 <template>
