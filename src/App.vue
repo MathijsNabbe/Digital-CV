@@ -1,7 +1,7 @@
-<template>
-  <ResumeLayout />
-</template>
-
 <script setup lang="ts">
-import ResumeLayout from './components/ResumeLayout.vue'
+import career from './data/career.json'
 </script>
+
+<template>
+  <h1>{{ career.profile.name }}</h1>
+</template>
