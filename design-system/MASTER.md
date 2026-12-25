@@ -18,7 +18,7 @@ The token values live in `src/style.css`.
 - Text is at most 70 characters wide, line height 1.6, never below 13px.
 - Contrast is at least 4.5:1, focus is always visible, and touch targets are at least 44px high.
 - Headings go h1 name, h2 section, h3 company or title, h4 role, without skipping levels.
-- No icons or emoji: links are labelled with words.
+- No icons or emoji, except the favicon (or fallback globe) next to a social link. Links are always labelled with words.
 - Movement is limited to short color transitions and smooth scrolling, both off under reduced motion.
 - Check at 375, 768, 1024 and 1440px.
 - Print uses its own plain A4 layout without photo or color. A single entry never splits across two pages.
