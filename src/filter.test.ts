@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import data from './data/career.json' with { type: 'json' }
 import type { Career } from './career.ts'
-import { categoriesOf, filterEntries, filterWork } from './filter.ts'
+import { categoriesOf, filterEntries, filterWork, keepJobs } from './filter.ts'
 
 const work = [
   {
@@ -27,6 +27,11 @@ test('several categories show entries matching any of them', () => {
 
 test('no categories shows nothing', () => {
   assert.deepEqual(roles([]), [])
+})
+
+test('individually picked jobs keep their company and drop empty ones', () => {
+  const picked = work[0].jobs[1]
+  assert.deepEqual(keepJobs(work, job => job === picked), [{ ...work[0], jobs: [picked] }])
 })
 
 test('an entry with several categories shows when any is on', () => {

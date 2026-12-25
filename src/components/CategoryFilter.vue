@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ categories: string[] }>()
+defineProps<{ categories: string[]; label: string }>()
 const active = defineModel<string[]>({ required: true })
 
 function toggle(category: string) {
@@ -10,7 +10,7 @@ function toggle(category: string) {
 </script>
 
 <template>
-  <div class="filter" role="group" aria-label="Show categories">
+  <div class="filter" role="group" :aria-label="label">
     <button
       v-for="category in categories"
       :key="category"
