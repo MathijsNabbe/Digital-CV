@@ -8,6 +8,7 @@ const url = 'https://mathijsnabbe.nl'
 function careerMeta(): Plugin {
   const { name, title, socials } = career.profile
   const heading = `${name} – ${title}`
+  const escapedHeading = heading.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   const description = `Resume of ${name}, ${title}.`
   const person = {
     '@context': 'https://schema.org',
@@ -19,9 +20,8 @@ function careerMeta(): Plugin {
   }
   return {
     name: 'career-meta',
-    transformIndexHtml: () => {
+    transformIndexHtml: html => {
       const tags: HtmlTagDescriptor[] = [
-        { tag: 'title', children: heading.replace(/&/g, '&amp;').replace(/</g, '&lt;') },
         { tag: 'meta', attrs: { name: 'description', content: description } },
         { tag: 'meta', attrs: { property: 'og:title', content: heading } },
         { tag: 'meta', attrs: { property: 'og:description', content: description } },
@@ -30,11 +30,14 @@ function careerMeta(): Plugin {
         {
           tag: 'script',
           attrs: { type: 'application/ld+json' },
-          children: JSON.stringify(person).replace(/</g, '\\u003c'),
+          children: JSON.stringify(person).replaceAll('<', '\\u003c'),
         },
       ]
       // Vite prepends by default, which would push <meta charset> past the first 1024 bytes.
-      return tags.map(tag => ({ ...tag, injectTo: 'head' }))
+      return {
+        html: html.replace(/<title>.*<\/title>/, () => `<title>${escapedHeading}</title>`),
+        tags: tags.map(tag => ({ ...tag, injectTo: 'head' })),
+      }
     },
   }
 }

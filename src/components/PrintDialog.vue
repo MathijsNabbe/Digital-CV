@@ -59,7 +59,7 @@ const fullCategories = computed({
   },
 })
 
-const print = () => window.print()
+const print = () => globalThis.print()
 </script>
 
 <template>

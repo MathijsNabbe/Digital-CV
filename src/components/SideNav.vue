@@ -12,8 +12,8 @@ function update() {
   if (pinned && ids.includes(current.value ?? '')) return
 
   const root = document.documentElement
-  const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= root.scrollHeight - 2
-  const line = window.innerHeight * 0.3
+  const atBottom = globalThis.scrollY > 0 && globalThis.scrollY + globalThis.innerHeight >= root.scrollHeight - 2
+  const line = globalThis.innerHeight * 0.3
   let next = ids[0]
   for (const id of ids) {
     if (atBottom || document.getElementById(id)!.getBoundingClientRect().top <= line) next = id
@@ -30,19 +30,29 @@ function unpin() {
   pinned = false
 }
 
+// Browser Back and Forward move the page without any of the input events below.
+// Clicking a section link also lands here, but then the fragment matches the pinned section.
+function onHistoryChange() {
+  if (globalThis.location.hash === `#${current.value}`) return
+  unpin()
+  update()
+}
+
 const userInput = ['wheel', 'touchmove', 'keydown', 'pointerdown']
 
 onMounted(() => {
   update()
-  window.addEventListener('scroll', update, { passive: true })
-  window.addEventListener('resize', update)
-  userInput.forEach(e => window.addEventListener(e, unpin, { passive: true }))
+  globalThis.addEventListener('scroll', update, { passive: true })
+  globalThis.addEventListener('resize', update)
+  globalThis.addEventListener('popstate', onHistoryChange)
+  userInput.forEach(e => globalThis.addEventListener(e, unpin, { passive: true }))
 })
 
 onBeforeUnmount(() => {
-  window.removeEventListener('scroll', update)
-  window.removeEventListener('resize', update)
-  userInput.forEach(e => window.removeEventListener(e, unpin))
+  globalThis.removeEventListener('scroll', update)
+  globalThis.removeEventListener('resize', update)
+  globalThis.removeEventListener('popstate', onHistoryChange)
+  userInput.forEach(e => globalThis.removeEventListener(e, unpin))
 })
 
 watch(() => props.sections, update, { flush: 'post' })

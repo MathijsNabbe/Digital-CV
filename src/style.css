@@ -391,6 +391,11 @@ section > h2 {
     display: grid;
     gap: 1.5rem;
     align-self: start;
+    /* Scrolls on its own in short windows. The padding keeps focus rings from being cut off. */
+    max-height: calc(100dvh - 5rem);
+    margin: -0.25rem;
+    padding: 0.25rem;
+    overflow-y: auto;
   }
 
   section {
