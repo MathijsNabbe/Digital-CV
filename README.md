@@ -17,7 +17,7 @@ All content is in [`src/data/career.json`](src/data/career.json). The website, t
 | `education` | Education and certificates, sorted newest first automatically |
 
 - Every job, skill group and education item needs at least one entry in `categories`. New categories get a button automatically.
-- Dates are `mm-yyyy`. Leave out `end` for something that is still running.
+- Dates are `mm-yyyy`. Leave out `end` for something that is still running. Jobs without an `end` are also listed under "Current roles" in the sidebar, whatever categories are on.
 - Education uses either a single `date`, or `start` and `end`.
 
 ```json

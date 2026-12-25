@@ -165,6 +165,28 @@ section > h2 {
   opacity: 0;
 }
 
+/* Current roles */
+.current {
+  grid-column: 1 / -1;
+}
+
+.current h2 {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.current ul {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+.current .muted {
+  display: block;
+  font-size: 0.875rem;
+}
+
 /* Section links */
 .sections {
   position: sticky;
@@ -511,13 +533,13 @@ section > h2 {
     font-size: 16pt;
   }
 
-  .print-sidebar ul {
+  .print-sidebar > ul {
     display: grid;
     gap: 2mm;
     margin-top: 5mm;
   }
 
-  .print-sidebar li {
+  .print-sidebar > ul > li {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     gap: 2mm;
@@ -540,7 +562,11 @@ section > h2 {
     margin-top: 8mm;
   }
 
-  .print-resume h2 {
+  .print-sidebar .current {
+    margin-top: 5mm;
+  }
+
+  .print-resume section > h2 {
     padding-top: 2mm;
     font-size: 15pt;
     break-after: avoid;

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Career, Company, Education, SkillGroup } from '../career.ts'
 import photo from '../images/profile.jpg'
+import CurrentRoles from './CurrentRoles.vue'
 import SocialIcon from './SocialIcon.vue'
 import ExperienceSection from './ExperienceSection.vue'
 import SkillsSection from './SkillsSection.vue'
@@ -22,6 +23,7 @@ const bare = (url: string) => url.replace(/^https?:\/\/(www\.)?|\/$/g, '')
       <img :src="photo" :alt="`Photo of ${profile.name}`" />
       <h1>{{ profile.name }}</h1>
       <p class="muted">{{ profile.title }}</p>
+      <CurrentRoles />
       <ul>
         <li v-for="social in profile.socials" :key="social.url">
           <SocialIcon :url="social.url" />
