@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { formatPeriod, type Company } from '../career.ts'
+import type { Company } from '../career.ts'
+import { formatPeriod } from '../dates.ts'
 
 defineProps<{ work: Company[] }>()
 </script>

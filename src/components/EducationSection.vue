@@ -1,13 +1,12 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { formatPeriod, type Education } from '../career.ts'
+import type { Education } from '../career.ts'
+import { formatPeriod, toIso } from '../dates.ts'
 
 const props = defineProps<{ education: Education[] }>()
 
-// "YYYY-MM" strings sort chronologically as text.
-const newestFirst = computed(() =>
-  [...props.education].sort((a, b) => (b.date ?? b.start ?? '').localeCompare(a.date ?? a.start ?? '')),
-)
+const sortKey = (item: Education) => toIso(item.date ?? item.start ?? '')
+const newestFirst = computed(() => [...props.education].sort((a, b) => sortKey(b).localeCompare(sortKey(a))))
 </script>
 
 <template>

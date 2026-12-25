@@ -20,7 +20,7 @@ export interface Company {
   jobs: Job[]
 }
 
-/** Either a single `date`, or `start` with an optional `end`. */
+/** Either a single `date`, or `start` with an optional `end`. All dates are "mm-yyyy". */
 export interface Education extends Entry {
   title: string
   institution: string
@@ -47,7 +47,3 @@ export interface Career {
 }
 
 export const career: Career = data
-
-export function formatPeriod({ date, start, end }: { date?: string; start?: string; end?: string }): string {
-  return date ?? `${start} – ${end ?? 'now'}`
-}
