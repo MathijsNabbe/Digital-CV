@@ -40,6 +40,21 @@
       "categories": ["Development"]
     },
     {
+      "title": "Agentic Development",
+      "items": ["Claude (Code)", "ChatGPT (Codex)"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "IDEs",
+      "items": ["Visual Studio Enterprise", "Visual Studio Code", "JetBrains Tools"],
+      "categories": ["Development"]
+    },
+    {
+      "title": "Tools",
+      "items": ["Jira", "Git", "GitHub Desktop", "Fork"],
+      "categories": ["Development"]
+    },
+    {
       "title": "Hospitality",
       "items": ["Fine dining", "Whisky & Wine", "Food & drink pairing", "Guest relations", "Shift supervision", "Staff training"],
       "categories": ["Hospitality"]
