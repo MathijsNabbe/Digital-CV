@@ -1,10 +1,36 @@
-html, body {
-  height: 100%;
-  margin: 0;
-<<<<<<< Updated upstream
-  overflow: hidden; /* prevent page scroll */
+/* Tokens: see design-system/MASTER.md */
+:root {
+  --background: #fafafa;
+  --foreground: #09090b;
+  --muted-foreground: #475569;
+  --border: #e4e4e7;
+  --tag: #e8ecf0;
+  --accent: #2563eb;
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
 }
-=======
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  color: var(--foreground);
+  font: 400 1rem/1.6 var(--sans);
+  scroll-behavior: smooth;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
 }
 
 ul {
@@ -497,4 +523,3 @@ section > h2 {
     list-style: square;
   }
 }
->>>>>>> Stashed changes

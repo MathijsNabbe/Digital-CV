@@ -4,19 +4,21 @@
     "title": "Fullstack Software Engineer",
     "socials": [
       {
-        "platform": "github",
+        "platform": "GitHub",
         "url": "https://github.com/MathijsNabbe"
       },
       {
-        "platform": "instagram",
+        "platform": "Instagram",
         "url": "https://www.instagram.com/bossche_barrels/"
       },
       {
-        "platform": "linkedin",
+        "platform": "LinkedIn",
         "url": "https://www.linkedin.com/in/mathijs-nabbe/"
       }
     ]
   },
+  "defaultCategories": ["Development"],
+  "skills": [],
   "work": [
     {
       "company": "STA Software (Pro4All)",
@@ -24,7 +26,7 @@
       "jobs": [
         {
           "role": "Fullstack Software Engineer",
-          "start": "2026-04",
+          "start": "04-2026",
           "employmentType": "Full-time",
           "workArrangement": "On-site",
           "categories": ["Development"]
@@ -37,8 +39,8 @@
       "jobs": [
         {
           "role": "Software Developer",
-          "start": "2022-08",
-          "end": "2026-03",
+          "start": "08-2022",
+          "end": "03-2026",
           "employmentType": "Full-time",
           "workArrangement": "On-site",
           "categories": ["Development"],
@@ -53,8 +55,8 @@
         },
         {
           "role": "First Emergency Responder",
-          "start": "2023-03",
-          "end": "2026-03",
+          "start": "03-2023",
+          "end": "03-2026",
           "categories": ["First Aid"],
           "highlights": [
             "Kept first aid kits & fire extinguisers up to date.",
@@ -70,7 +72,7 @@
       "jobs": [
         {
           "role": "Tasting Room Host",
-          "start": "2024-12",
+          "start": "12-2024",
           "employmentType": "Part-time",
           "categories": ["Hospitality"],
           "description": "Apart from my technical career i like to keep busy in the weekends. As a host in Bus Whisky's tasting room i am responsible for creating an extraordinary evening for all whisky-lovers after the afternoon-tours through the distillery and before they will spend the night in our on-site B&B.",
@@ -88,8 +90,8 @@
       "jobs": [
         {
           "role": "Restaurant Host",
-          "start": "2021-11",
-          "end": "2022-09",
+          "start": "11-2021",
+          "end": "09-2022",
           "employmentType": "Part-time",
           "categories": ["Hospitality"],
           "description": "Responsible for running the restaurant and guarding the quality of our services.",
@@ -101,8 +103,8 @@
         },
         {
           "role": "Restaurant Server",
-          "start": "2021-06",
-          "end": "2022-09",
+          "start": "06-2021",
+          "end": "09-2022",
           "employmentType": "Part-time",
           "categories": ["Hospitality"],
           "highlights": [
@@ -112,8 +114,9 @@
         },
         {
           "role": "Housekeeping",
-          "start": "2021-04",
-          "end": "2021-06",
+          "categories": ["Hospitality"],
+          "start": "04-2021",
+          "end": "06-2021",
           "employmentType": "Part-time"
         }
       ]
@@ -125,24 +128,24 @@
         {
           "role": "Intern Wordpress Developer",
           "categories": ["Development"],
-          "start": "2022-02",
-          "end": "2022-08",
+          "start": "02-2022",
+          "end": "08-2022",
           "employmentType": "Internship",
           "workArrangement": "Hybrid"
         },
         {
           "role": "Junior Wordpress Developer",
           "categories": ["Development"],
-          "start": "2020-12",
-          "end": "2022-03",
+          "start": "12-2020",
+          "end": "03-2022",
           "employmentType": "Part-time",
           "workArrangement": "Hybrid"
         },
         {
           "role": "Intern Wordpress Developer",
           "categories": ["Development"],
-          "start": "2020-08",
-          "end": "2021-02",
+          "start": "08-2020",
+          "end": "02-2021",
           "employmentType": "Internship",
           "workArrangement": "Hybrid"
         }
@@ -155,8 +158,8 @@
         {
           "role": "Carwash Employee",
           "categories": ["Retail"],
-          "start": "2020-11",
-          "end": "2021-07",
+          "start": "11-2020",
+          "end": "07-2021",
           "employmentType": "Part-time",
           "highlights": [
             "Ensure cars are loaded on the conveyors correctly.",
@@ -172,29 +175,31 @@
       "jobs": [
         {
           "role": "Crew member",
-          "start": "2017-11",
-          "end": "2020-09",
+          "start": "11-2017",
+          "end": "09-2020",
           "employmentType": "Part-time",
           "categories": ["Hospitality"],
           "description": "Allround function in both production and service."
         },
         {
           "role": "RDM Food Quality",
-          "start": "2018-05",
-          "end": "2020-04",
+          "start": "05-2018",
+          "end": "04-2020",
           "categories": ["Hospitality"],
           "description": "Member of a board responsibly for guarding food quality and production."
         },
         {
           "role": "Technical Maintenance",
-          "start": "2019-11",
-          "end": "2020-02",
+          "categories": ["Hospitality"],
+          "start": "11-2019",
+          "end": "02-2020",
           "description": "Clean, repair and maintain all machinery within the production-lines."
         },
         {
           "role": "Crewtrainer",
-          "start": "2018-06",
-          "end": "2020-09",
+          "categories": ["Hospitality"],
+          "start": "06-2018",
+          "end": "09-2020",
           "description": "Additional tasks & responsibilities as a crew-member, such as reporting, training and improving the staff and their procedures."
         }
       ]
@@ -206,8 +211,8 @@
         {
           "role": "Orderpicker",
           "categories": ["Logistics"],
-          "start": "2016-11",
-          "end": "2017-02",
+          "start": "11-2016",
+          "end": "02-2017",
           "employmentType": "Part-time"
         }
       ]
@@ -216,52 +221,52 @@
   "education": [
     {
       "title": "Rijbewijs B",
+      "categories": ["General"],
       "institution": "CBR",
-      "date": "2021-06"
+      "date": "06-2021"
     },
     {
       "title": "Advanced-Forms voor 365 Business Central",
       "institution": "Quadira B.V.",
-      "date": "2022-08",
+      "date": "08-2022",
       "categories": ["Development"]
     },
     {
       "title": "Advanced-Forms voor 365 Finance & Operations",
       "institution": "Quadira B.V.",
-      "date": "2022-08",
+      "date": "08-2022",
       "categories": ["Development"]
     },
     {
       "title": "First Emergency Responder (BHV)",
       "institution": "EHBOService.eu",
-      "date": "2023-03",
+      "date": "03-2023",
       "categories": ["First Aid"]
     },
     {
       "title": "First Emergency Responder (BHV)",
       "institution": "Arbocentrum",
-      "date": "2025-12",
-      "categories": ["First Aid"],
-      "link": "/documents/Certificaat M.A.H. Nabbe.pdf"
+      "date": "12-2025",
+      "categories": ["First Aid"]
     },
     {
       "title": "Horeca Opleidings Programma (HOP)",
       "institution": "Royal Swinkels",
-      "date": "2025-03",
-      "categories": ["Hospitality"],
-      "link": "/documents/HOP_Swincles.pdf"
+      "date": "03-2025",
+      "categories": ["Hospitality"]
     },
     {
       "title": "Havo (Natuur & Gezondheid)",
+      "categories": ["General"],
       "institution": "Rodenborch College",
-      "start": "2013-09",
-      "end": "2019-07"
+      "start": "09-2013",
+      "end": "07-2019"
     },
     {
       "title": "Applicatie- en Mediaontwikkelaar (MBO 4)",
       "institution": "Koning Willem I College",
-      "start": "2019-09",
-      "end": "2022-07",
+      "start": "09-2019",
+      "end": "07-2022",
       "categories": ["Development"]
     }
   ]
