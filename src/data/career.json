@@ -41,7 +41,7 @@
     },
     {
       "title": "Agentic Development",
-      "items": ["Claude (Code)", "ChatGPT (Codex)"],
+      "items": ["Claude (Code)", "ChatGPT (Codex)", "Grok (Build / Cursor)"],
       "categories": ["Development"]
     },
     {
